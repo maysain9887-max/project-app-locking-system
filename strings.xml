@@ -1,0 +1,27 @@
+# GeoLock AI ProGuard Rules
+
+# Keep Firebase models
+-keep class com.geolock.ai.data.model.** { *; }
+-keep class com.google.firebase.** { *; }
+
+# Keep Hilt
+-keep class dagger.hilt.** { *; }
+-keep class javax.inject.** { *; }
+
+# Keep Room
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep @androidx.room.Entity class * { *; }
+-keep @androidx.room.Dao interface * { *; }
+
+# Keep Google Play Services
+-keep class com.google.android.gms.** { *; }
+
+# Keep Biometric
+-keep class androidx.biometric.** { *; }
+
+# Keep Security Crypto
+-keep class androidx.security.crypto.** { *; }
+
+# Kotlin Coroutines
+-keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}
+-keepnames class kotlinx.coroutines.CoroutineExceptionHandler {}
